@@ -1,0 +1,2 @@
+The front end application is made on JavaScript.
+References about how it's being made can be found on [New Think Tank object oriented javascript tutorial](http://www.newthinktank.com/2015/09/object-oriented-javascript/)
